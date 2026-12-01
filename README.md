@@ -87,8 +87,6 @@ const z3ro = {
 ```txt
 > Trabalho de casa e gosto de resolver problema chato de empresa com código
 > Já fiz app que gera DANFE, extensão de navegador e sistema de ordem de serviço
-> Fora do código: aprendendo cavaquinho
-> Próximo passo: <escreva aqui o que você quer aprender ou construir>
 ```
 
 </details>
